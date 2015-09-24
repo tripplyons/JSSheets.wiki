@@ -13,13 +13,13 @@ To make a comment, simply start the cell with a `#`.
 
 `#Hello` (Will show as `Hello` in the cell editor)
 
-Equations
+Functions
 ---------
 
-#### Equation Syntax
+#### Functions Syntax
 ```
-Equation Declaration
-| Equation in use
+Functions Declaration
+| Functions in use
 | |  Cell Reference
 | |  | Seperator
 | |  | |Value reference
@@ -35,4 +35,4 @@ To set a cell's value to another cell's value, use the following syntax.
 
 `=D8`  (Will return the value of `D8`)
 
-**See [Equations](https://github.com/tripplyons/JSSheets/wiki/Equations) for a list of equations.**
+**See [Functions](https://github.com/tripplyons/JSSheets/wiki/Functions) for a list of functions.**
