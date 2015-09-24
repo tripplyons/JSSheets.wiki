@@ -35,4 +35,4 @@ To set a cell's value to another cell's value, use the following syntax.
 
 `=D8`  (Will return the value of `D8`)
 
-**See (Equations)[https://github.com/tripplyons/JSSheets/wiki/Equations] for a list of equations.**
+**See [Equations](https://github.com/tripplyons/JSSheets/wiki/Equations) for a list of equations.**
