@@ -36,3 +36,10 @@ To set a cell's value to another cell's value, use the following syntax.
 `=D8`  (Will return the value of `D8`)
 
 **See [Functions](https://github.com/tripplyons/JSSheets/wiki/Functions) for a list of functions.**
+
+Keys
+----
+
+* `CTRL+C` to copy
+* `CTRL+V` to paste
+* `CTRL+DEL` to delete all contents
