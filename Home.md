@@ -11,7 +11,7 @@ Click on a cell and type in a number, to set it to that value.
 
 To make a comment, simply start the cell with a `#`.
 
-`#Hello` (Will show as `Hello` in the cell editor)
+`#HELLO` (Will show as `HELLO` in the cell editor)
 
 Functions
 ---------
